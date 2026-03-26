@@ -70,10 +70,3 @@ from strategies.estrategia_pago import EstrategiaPago
 class PagoConTarjeta(EstrategiaPago):
     def procesar(self, cantidad: float) -> str:
         return f"Cargo de ${cantidad} procesado con tarjeta de credito."
-```
-## Autores:
-1. Maria Norma Gil Garcia
-2. Ligia Gabriela Barrera Copa
-3. Victor Hugo Gutierrez Coimbra
-4. Limber Maldonado Casillo
-5. Luis Augusto Ortega Zeballos
